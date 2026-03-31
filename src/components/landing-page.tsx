@@ -16,7 +16,7 @@ const fadeInUp = {
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
-    transition: { delay: i * 0.15, duration: 0.6, ease: "easeOut" },
+    transition: { delay: i * 0.15, duration: 0.6, ease: "easeOut" as const },
   }),
 };
 
@@ -112,7 +112,7 @@ export function LandingPage() {
             transition={{
               duration: 6,
               repeat: Infinity,
-              ease: "easeInOut",
+              ease: "easeInOut" as const,
             }}
           />
           <motion.div
@@ -128,7 +128,7 @@ export function LandingPage() {
             transition={{
               duration: 8,
               repeat: Infinity,
-              ease: "easeInOut",
+              ease: "easeInOut" as const,
               delay: 2,
             }}
           />
@@ -166,7 +166,7 @@ export function LandingPage() {
                   className="absolute -bottom-1 left-0 h-1 bg-[var(--color-pa-red)] rounded-full"
                   initial={{ width: 0 }}
                   animate={{ width: "100%" }}
-                  transition={{ delay: 0.8, duration: 0.8, ease: "easeOut" }}
+                  transition={{ delay: 0.8, duration: 0.8, ease: "easeOut" as const }}
                 />
               </span>
             </motion.h1>
@@ -208,7 +208,7 @@ export function LandingPage() {
           <motion.div
             className="flex justify-center mt-16"
             animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" as const }}
           >
             <ChevronDown className="w-5 h-5 text-[var(--color-pa-muted)]/40" />
           </motion.div>
